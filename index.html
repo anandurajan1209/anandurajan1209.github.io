@@ -1,0 +1,82 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Anandu Rajan | FPGA and Embedded Systems Developer</title>
+<meta name="description" content="Explore Anandu Rajan’s ASIC design skills and FPGA and embedded systems projects on GitHub, including matrix multiplication, arithmetic circuits and motor control.">
+<meta name="theme-color" content="#0B1120">
+<meta property="og:type" content="website"><meta property="og:title" content="Anandu Rajan | FPGA and Embedded Systems">
+<meta property="og:description" content="ASIC design with Cadence, FPGA projects and embedded systems by Anandu Rajan.">
+<meta property="og:url" content="https://anandurajan1209.github.io/">
+<meta property="og:image" content="https://anandurajan1209.github.io/preview.png">
+<meta property="og:image:alt" content="Anandu Rajan, FPGA and Embedded Systems Developer, with a digital clock waveform">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="lab.css?v=gds12"><link rel="stylesheet" href="bench.css?v=gds12"><script src="lab.js?v=gds12" defer></script><script src="silicon.js?v=gds12" defer></script><link rel="stylesheet" href="flow.css?v=gds12"></head>
+<body><noscript>Interactive animations require JavaScript. Open this portfolio in a browser with JavaScript enabled.</noscript><div aria-hidden="true" class="atmos"><div class="bloom"></div><canvas id="backplane"></canvas></div><div class="progress" aria-hidden="true"></div><a href="#main" class="skip">Skip to content</a>
+<header><div class="wrap bar">
+<a href="#main" class="logo" aria-label="Anandu Rajan home"><svg viewBox="0 0 44 32" aria-hidden="true"><path d="M1 23H9V7H20V23H31V7H43" fill="none" stroke="currentColor" stroke-width="3.5"/></svg>AR</a>
+<nav id="nav" aria-label="Main"><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#contact">Contact</a><a href="https://github.com/anandurajan1209" class="git">GitHub</a></nav>
+<button id="motion" aria-label="Pause animations" title="Pause animations"><span>Play</span></button><button id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+</div></header>
+<main id="main"><div class="hero">
+<div class="wrap intro"><div class="bio"><div class="kicker">FPGA · ASIC · Firmware</div><h1>Anandu <span>Rajan</span></h1>
+<h2>FPGA and Embedded Systems Developer</h2><p>I design digital circuits in Verilog, use Cadence tools for ASIC design and write firmware for embedded systems.</p>
+<div class="actions"><a class="primary" href="#projects">View projects</a><a download href="Anandu_Rajan_Resume.pdf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>Download resume</a></div></div>
+<figure class="scope"><figcaption><i></i>Logic analyzer <span>Timing diagram</span></figcaption>
+<svg id="plot" viewBox="0 0 536 224" role="img" aria-label="Illustrative digital timing diagram. On each rising clock edge with valid high, the data bus spells Anandu Rajan, including a space between the names."></svg>
+<div class="decode">Decoded data <b>Anandu Rajan</b></div></figure></div></div>
+<section class="process" aria-label="Illustrative ASIC design flow"><div class="wrap"><div class="flowTitle">RTL to GDSII <span>Scroll to follow the design</span></div><ol id="steps"></ol></div></section>
+<section id="projects" class="wrap"><h2>GitHub projects</h2><div class="grid"><article class="sheet reveal"><div class="panel"><small>Verilog · FPGA</small><h3>FPGA matrix multiplier</h3><h4>Problem</h4><p>How can one FPGA handle different matrix sizes without reprogramming?</p><h4>Result</h4><p>The state machine reads the matrix size from switches. The datapath clears unused entries and sums four products per output. A self-checking testbench compares results with expected values.</p></div>
+ <div class="instrument"><h4>Block diagram</h4><ol class="blocks"><li>Switches</li><li>Control FSM</li><li>MAC array</li><li>Display</li></ol>
+ <figure><svg class="wave" role="img" aria-label="Example timing for clk and enable, not measured" viewBox="0 0 340 88"><text x="6" y="27">clk</text><text x="6" y="67">en</text><path d="M66 32H334M66 72H334" stroke="#43536b"/><path d="M66 32h16.5V12h16.5V32h16.5V12h16.5V32h16.5V12h16.5V32h16.5V12h16.5V32h16.5V12h16.5V32h16.5V12h16.5V32h16.5V12h16.5V32h16.5V12h16.5" stroke="#22D3EE"/><path d="M66 72h16.5h16.5h16.5h16.5h16.5V52h16.5h16.5h16.5h16.5h16.5h16.5V72h16.5h16.5h16.5h16.5h16.5" stroke="#F59E0B"/><path class="probe" d="M65 0V88" stroke="#e6edf7"/></svg><figcaption>Illustrative waveform</figcaption></figure>
+ <h4>Key specs</h4><p>2×2, 3×3 or 4×4 matrices · 4-bit inputs · 12-bit outputs</p></div>
+ <a class="source" href="https://github.com/anandurajan1209/MAC-MODULE" aria-label="View on GitHub — FPGA matrix multiplier">View on GitHub</a></article><article class="sheet reveal"><div class="panel"><small>Verilog · RTL</small><h3>16-bit arithmetic units</h3><h4>Problem</h4><p>How do different arithmetic circuits handle carries and partial products?</p><h4>Result</h4><p>The carry-select adder prepares two sums per block and selects one using the incoming carry. The array multiplier registers a 32-bit product.</p></div>
+ <div class="instrument"><h4>Block diagram</h4><ol class="blocks"><li>Operands</li><li>Arithmetic unit</li><li>Register</li></ol>
+ <figure><svg class="wave" role="img" aria-label="Example timing for clk and carry, not measured" viewBox="0 0 340 88"><text x="6" y="27">clk</text><text x="6" y="67">carry</text><path d="M66 32H334M66 72H334" stroke="#43536b"/><path d="M66 32h16.5V12h16.5V32h16.5V12h16.5V32h16.5V12h16.5V32h16.5V12h16.5V32h16.5V12h16.5V32h16.5V12h16.5V32h16.5V12h16.5V32h16.5V12h16.5" stroke="#22D3EE"/><path d="M66 72h16.5h16.5h16.5V52h16.5h16.5h16.5h16.5V72h16.5h16.5h16.5h16.5h16.5V52h16.5h16.5h16.5h16.5" stroke="#F59E0B"/><path class="probe" d="M65 0V88" stroke="#e6edf7"/></svg><figcaption>Illustrative waveform</figcaption></figure>
+ <h4>Key specs</h4><p>16-bit operands · Adders, multipliers and comparators</p></div>
+ <a class="source" href="https://github.com/anandurajan1209/verilog-vivado" aria-label="View on GitHub — 16-bit arithmetic units">View on GitHub</a></article><article class="sheet reveal"><div class="panel"><small>Assembly · Proteus</small><h3>8051 motor controller</h3><h4>Problem</h4><p>How can push buttons control motor speed and direction?</p><h4>Result</h4><p>The 8051 varies the PWM duty cycle to adjust speed. The L293D drives the motor and switches direction. The repository includes the Proteus circuit and HEX file.</p></div>
+ <div class="instrument"><h4>Block diagram</h4><ol class="blocks"><li>Buttons</li><li>8051</li><li>L293D</li><li>Motor</li></ol>
+ <figure><svg class="wave" role="img" aria-label="Example timing for PWM and dir, not measured" viewBox="0 0 340 88"><text x="6" y="27">PWM</text><text x="6" y="67">dir</text><path d="M66 32H334M66 72H334" stroke="#43536b"/><path d="M66 32h16.5V12h16.5V32h16.5h16.5h16.5V12h16.5V32h16.5h16.5h16.5V12h16.5h16.5h16.5V32h16.5V12h16.5h16.5h16.5" stroke="#22D3EE"/><path d="M66 72h16.5h16.5h16.5h16.5h16.5h16.5h16.5h16.5h16.5h16.5h16.5h16.5h16.5h16.5h16.5h16.5" stroke="#F59E0B"/><path class="probe" d="M65 0V88" stroke="#e6edf7"/></svg><figcaption>Illustrative waveform</figcaption></figure>
+ <h4>Key specs</h4><p>Timer0 PWM · Direction control · Proteus simulation</p></div>
+ <a class="source" href="https://github.com/anandurajan1209/Dc-motor-interfacing-using-8051-microcontroller" aria-label="View on GitHub — 8051 motor controller">View on GitHub</a></article><article class="sheet reveal"><div class="panel"><small>Verilog · Spartan-7</small><h3>FPGA Tic-Tac-Toe</h3><h4>Problem</h4><p>How can two players share a physical board without overwriting moves?</p><h4>Result</h4><p>The game logic validates moves, alternates turns and detects wins or draws. LEDs show the board while the display reports game status.</p></div>
+ <div class="instrument"><h4>Block diagram</h4><ol class="blocks"><li>Buttons</li><li>Game FSM</li><li>LEDs</li></ol>
+ <figure><svg class="wave" role="img" aria-label="Example timing for select and turn, not measured" viewBox="0 0 340 88"><text x="6" y="27">sel</text><text x="6" y="67">turn</text><path d="M66 32H334M66 72H334" stroke="#43536b"/><path d="M66 32h16.5h16.5V12h16.5V32h16.5h16.5h16.5h16.5h16.5V12h16.5V32h16.5h16.5h16.5h16.5V12h16.5V32h16.5h16.5" stroke="#22D3EE"/><path d="M66 72h16.5h16.5h16.5V52h16.5h16.5h16.5h16.5h16.5h16.5V72h16.5h16.5h16.5h16.5h16.5V52h16.5h16.5" stroke="#F59E0B"/><path class="probe" d="M65 0V88" stroke="#e6edf7"/></svg><figcaption>Illustrative waveform</figcaption></figure>
+ <h4>Key specs</h4><p>3×3 board · Two players · Seven-segment display</p></div>
+ <a class="source" href="https://github.com/anandurajan1209/Tic-Tac-Toe-using-FPGA" aria-label="Presentation on GitHub — FPGA Tic-Tac-Toe">Presentation on GitHub</a></article><article class="sheet reveal"><div class="panel"><small>FPGA · Digital logic</small><h3>FPGA decimal counter</h3><h4>Problem</h4><p>How can a fast system clock drive a human-readable counter?</p><h4>Result</h4><p>Each tick advances the right counter. When it rolls over, the left counter advances. At the final threshold the display holds its completion message.</p></div>
+ <div class="instrument"><h4>Block diagram</h4><ol class="blocks"><li>Clock</li><li>Divider</li><li>Counter</li><li>Display</li></ol>
+ <figure><svg class="wave" role="img" aria-label="Example timing for tick and roll, not measured" viewBox="0 0 340 88"><text x="6" y="27">tick</text><text x="6" y="67">roll</text><path d="M66 32H334M66 72H334" stroke="#43536b"/><path d="M66 32h16.5V12h16.5V32h16.5h16.5h16.5V12h16.5V32h16.5h16.5h16.5V12h16.5V32h16.5h16.5h16.5V12h16.5V32h16.5h16.5" stroke="#22D3EE"/><path d="M66 72h16.5h16.5h16.5h16.5h16.5h16.5h16.5h16.5h16.5V52h16.5V72h16.5h16.5h16.5h16.5h16.5h16.5" stroke="#F59E0B"/><path class="probe" d="M65 0V88" stroke="#e6edf7"/></svg><figcaption>Illustrative waveform</figcaption></figure>
+ <h4>Key specs</h4><p>Debounced reset · Two seven-segment displays · LEDs</p></div>
+ <a class="source" href="https://github.com/anandurajan1209/COUNTER_FPGA_1_to10" aria-label="View on GitHub — FPGA decimal counter">View on GitHub</a></article></div></section>
+<section class="wrap" id="skills"><h2>Technical skills</h2><div class="pinout">
+<div class="chip" aria-hidden="true">AR<span>Skills pinout</span></div>
+<div class="bank"><h3>Digital design</h3><ul><li>Verilog</li><li>Vivado</li><li>Icarus Verilog</li></ul></div>
+<div class="bank"><h3>Embedded</h3><ul><li>ESP32</li><li>Embedded C</li><li>8051</li></ul></div>
+<div class="bank"><h3>DSP and simulation</h3><ul><li>Python</li><li>MATLAB</li><li>FFT</li></ul></div>
+</div><article class="asic">
+<div><small>Cadence toolchain</small><h3>ASIC chip design</h3>
+<p>I use Cadence tools to simulate RTL, synthesize logic, place and route a design, and check that the gate-level netlist matches the RTL.</p>
+<dl><dt>Xcelium</dt><dd>RTL simulation</dd><dt>Genus</dt><dd>Logic synthesis</dd><dt>Innovus</dt><dd>Physical design</dd><dt>Conformal LEC</dt><dd>Logical equivalence checking</dd></dl></div>
+<div class="demo"><h4>CMOS inverter · interactive model</h4>
+<svg viewBox="0 0 340 218" role="img" aria-label="Complementary MOS transistors form an inverter. A low input turns on the PMOS and a high input turns on the NMOS.">
+<g stroke="#93a4bd" stroke-width="2" stroke-linejoin="round">
+<path d="M35 110H99V62H130 M99 110V158H136 M136 44V80 M136 140V176"/>
+<circle cx="136" cy="62" r="5" fill="#0b1120"/>
+<path class="pm" d="M157 27H201 M179 27V47H145V77H179V110"/>
+<path class="nm" d="M179 110V143H145V173H179V193 M162 193H196 M168 199H190 M174 205H184"/>
+<path class="out" d="M179 110H310"/></g>
+<circle cx="99" cy="110" r="3" fill="#93a4bd"/><circle cx="179" cy="110" r="4" class="out"/>
+<text x="166" y="19">VDD</text><text x="10" y="100" id="inText">IN 0</text><text x="279" y="100" id="outText">OUT 1</text>
+<text x="200" y="67" id="pText">PMOS ON</text><text x="200" y="163" id="nText">NMOS OFF</text>
+</svg>
+<div class="switches"><button id="gate" aria-label="Toggle input high" aria-pressed="false">Toggle input</button><output id="logic" for="gate">0 → 1</output></div></div></article></section>
+<section class="wrap" id="experience"><h2>Experience &amp; education</h2><div class="timeline"><article><small>Internship</small><h3>VLSI and FPGA design</h3><p>Department of Electronics, CUSAT</p><p>I explored FPGA implementation and the ASIC design flow, including synthesis, physical design and equivalence checking.</p></article>
+<article><small>Expected graduation · 2028</small><h3>B.Tech in Electronics and Communication Engineering</h3><p>Government Engineering College Wayanad, Kerala</p></article></div></section>
+<section id="contact" class="wrap"><h2>Contact</h2><p>For project enquiries, please include your target board, expected behavior and timeline.</p><div class="actions"><a href="mailto:anandhurajan061@gmail.com" id="email">anandhurajan061@gmail.com</a><button id="copy">Copy email</button><a href="https://www.linkedin.com/in/anandu-rajan-12i2005">LinkedIn</a><a href="https://github.com/anandurajan1209">GitHub</a></div><div role="status" id="status"></div></section></main>
+<footer class="wrap">© Anandu Rajan<a href="#main">Back to top</a></footer><aside class="hud" aria-label="Illustrative design flow"><div class="wrap">
+<div class="currentLabel"><small>RTL to GDSII</small><strong id="stageName">RTL design</strong></div>
+<div id="segments" aria-hidden="true"></div>
+<button id="inspect" aria-haspopup="dialog">Inspect flow</button></div></aside>
+<dialog id="detail" aria-labelledby="stageTitle">
+<div class="dialogTitle"><small>RTL to GDSII · Illustration</small><button id="dismiss" aria-label="Close flow viewer">×</button></div>
+<canvas id="wide" width="900" height="440" aria-hidden="true"></canvas>
+<h3 id="stageTitle"></h3><p id="explain"></p>
+<div class="controls"><button id="prev">Previous</button><input id="scrub" type="range" min="0" max="10" value="0" aria-label="Design stage"><button id="next">Next</button></div>
+</dialog></body></html>
